@@ -12,7 +12,6 @@ AntonTek is a team formed by graduates (include Coachs, College student..) of [O
 
 - **Hardware Design** — Custom PCB design, sensor integration, and interface modules for popular robotics and microcontroller platforms.
 - **Firmware & Libraries** — Device firmware plus ready-to-use libraries and examples for Pybricks, SPIKE™ App, and other ecosystems.
-- **Documentation — Clear, thorough technical manuals so every module is easy to adopt and integrate.
 - **Custom Software & Hardware Development** — We offer bespoke software and hardware customization services, tailored to your specific project requirements.
 
 ## Our Products
@@ -24,13 +23,6 @@ AntonTek is a team formed by graduates (include Coachs, College student..) of [O
 | **PS2 Gamepad Adapter for SPIKE™/EV3** | PS2 gamepad to LEGO® sensor interface module — dual analog sticks and 16 buttons in a single LPF2 / LUMP device. |
 
 ......And more is on the way! Stay tuned!
-
-## Supported Platforms
-
-- LEGO® SPIKE™ Prime / Robot Inventor Hub
-- LEGO® MINDSTORMS® EV3
-- Pybricks (Python / Blocks)
-- SPIKE™ App 3 (Python / Word Blocks)
 
 ## Get Involved
 
