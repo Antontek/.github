@@ -1,12 +1,43 @@
-## Hi there 👋
+# AntonTek
 
-<!--
+**Engineering the future of hardware development — a team of OFDL Robotics graduates.**
 
-**Here are some ideas to get you started:**
+---
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+## Who We Are
+
+AntonTek is a team formed by graduates of OFDL Robotics. We design and build modular hardware that bridges the gap between creative ideas and working prototypes — from sensor adapters to gamepad interfaces — so makers, educators, and builders can focus on what they want to create rather than how to wire it up.
+
+## What We Do
+
+- **Hardware Design** — Custom PCB design, sensor integration, and interface modules for popular robotics and microcontroller platforms.
+- **Firmware & Libraries** — Device firmware plus ready-to-use libraries and examples for Pybricks, SPIKE™ App, and other ecosystems.
+- **Documentation — Clear, thorough technical manuals so every module is easy to adopt and integrate.
+- **Custom Software & Hardware Development** — We offer bespoke software and hardware customization services, tailored to your specific project requirements.
+
+## Our Products
+
+| Product | Description |
+|---|---|
+| **3CH Servo Hub for LEGO® SPIKE™** | Three-channel RC Servo Motor Control Module for LEGO® SPIKE™ Prime, Robot Inventor Hub. |
+| **A/D Sensor Expander for SPIKE™/EV3** | Four-channel analog sensor expansion module (LPF2 / LUMP) for LEGO® SPIKE™ Prime, Robot Inventor Hub, and MINDSTORMS® EV3. |
+| **PS2 Gamepad Adapter for SPIKE™/EV3** | PS2 gamepad to LEGO® sensor interface module — dual analog sticks and 16 buttons in a single LPF2 / LUMP device. |
+
+......And more is on the way! Stay tuned!
+
+## Supported Platforms
+
+- LEGO® SPIKE™ Prime / Robot Inventor Hub
+- LEGO® MINDSTORMS® EV3
+- Pybricks (Python / Blocks)
+- SPIKE™ App 3 (Python / Word Blocks)
+
+## Get Involved
+
+- Browse our repositories for libraries, examples, and technical manuals.
+- Found a bug or have a feature request? Open an issue — we welcome feedback and contributions.
+- Interested in collaborating? Reach out to us.
+
+---
+
+*AntonTek — Engineering the future of hardware development.*
